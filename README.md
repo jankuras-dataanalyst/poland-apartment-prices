@@ -72,3 +72,11 @@ notebooks/figures/                   charts used in this README
 data/summary/city_summary.csv        one row per city: prices, rents, yield
 data/summary/price_growth.csv        price growth per city
 ```
+
+## License
+
+Code: [MIT License](LICENSE), © 2026 Jan Kuraś.
+
+Data in `data/` is derived from [Apartment Prices in Poland](https://www.kaggle.com/datasets/krzysztofjamroz/apartment-prices-in-poland) by Krzysztof Jamroz, licensed under the Apache License 2.0. The cleaned files are a modified version of the original data.
+
+This is portfolio work, not financial or investment advice.
