@@ -1,7 +1,7 @@
 # Apartment Prices in Poland
 
-An analysis of **195,568 apartment offers for sale** and **70,847 offers for rent** from the 15 largest Polish cities,
-collected every month from August 2023 to June 2024.
+An analysis of apartment offers from the 15 largest Polish cities, collected every month from August 2023 to June 2024:
+**195,568 monthly records of flats for sale** (92,967 different flats) and **70,847 of flats for rent** (37,941 different flats).
 
 **Tools:** Python (pandas, matplotlib), Jupyter Notebook
 
@@ -75,8 +75,8 @@ data/summary/price_growth.csv        price growth per city
 
 ## License
 
-Code: [MIT License](LICENSE), © 2026 Jan Kuraś.
+Code (Python and the notebook): [MIT License](LICENSE), © 2026 Jan Kuraś. The MIT License does not cover the data.
 
-Data in `data/` is derived from [Apartment Prices in Poland](https://www.kaggle.com/datasets/krzysztofjamroz/apartment-prices-in-poland) by Krzysztof Jamroz, licensed under the Apache License 2.0. The cleaned files are a modified version of the original data.
+Data in `data/` is derived from [Apartment Prices in Poland](https://www.kaggle.com/datasets/krzysztofjamroz/apartment-prices-in-poland) by Krzysztof Jamroz, licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The files are a modified version of the original data: joined, cleaned and summarised per city.
 
-This is portfolio work, not financial or investment advice.
+This is portfolio work, not financial or investment advice. It is not connected with or endorsed by the author of the dataset or Kaggle.
